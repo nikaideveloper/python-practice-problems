@@ -1,0 +1,5 @@
+f = open("sample.txt",'a')
+f.write("Hii Bro")
+f1 = open("sample.txt",'r')
+print(f1.readline())
+f1.close()
